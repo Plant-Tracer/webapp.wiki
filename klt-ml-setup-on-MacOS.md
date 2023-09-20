@@ -1,4 +1,4 @@
-Here's what I've done so far to setup for klt/ml on MacOS 13:
+Here's what I've done so far to setup for klt/ml on MacOS Ventura 13.4.1:
 ```
 brew install jupyterlab
 brew install python-tk
