@@ -9,15 +9,10 @@ Open PAT.ipynb
 Launcher — Console - Python3 (ipykernel)
 !pip3 install numpy opencv-python torch torchvision PIL tk matplotlib pandas
 ```
-I'm getting this, though:
+I got a 
 ```
-File /opt/homebrew/Cellar/python@3.11/3.11.5/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py:38
-     35 import sys
-     36 import types
----> 38 import _tkinter # If this fails your Python may not be configured for Tk
-     39 TclError = _tkinter.TclError
-     40 from tkinter.constants import *
-
 ModuleNotFoundError: No module named '_tkinter'
 ```
-Stuck here for now 
+at this point, and that was mysterious. I restarted JupyterLab and the error went away. So maybe installing the python packages before starting JupyterLab would have worked better, assuming that both the command line python environment and the Juptyer Python kernel are using the same package repository.
+
+Note: this wiki page should be in the klt repo's Wiki, but there isn't one yet.
