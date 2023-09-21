@@ -1,5 +1,9 @@
-Here's what I've done so far to setup for klt/ml on MacOS Ventura 13.4.1:
+Here's what I've done so far to setup for klt/ml on MacOS Ventura 13.4.1 (assuming a fresh-ish MacOS install):
 ```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew update && brew upgrade
+# consider instead installing pyenv and/or conda for Jupyter? Hmm.
+brew install python3
 brew install jupyterlab
 brew install python-tk
 cd klt/ml
