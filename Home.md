@@ -4,5 +4,5 @@ Here is documentation about the Plant Tracer project and how to participate in i
 
 * [About Plant Tracer](https://planttracer.com/about)
 * [VS Code Setup for Plant Tracer webapp developers](VS-Code-Setup-for-Plant%E2%80%90Tracer-webapp-developers)
-* [Learn Bottle and Ninja](https://github.com/Plant-Tracer/webapp/blob/main/doc/gallery_learning_plan.md)
+* [Learn Bottle and Ninja](https://github.com/Plant-Tracer/webapp/blob/main/docs/gallery_learning_plan.rst)
 
