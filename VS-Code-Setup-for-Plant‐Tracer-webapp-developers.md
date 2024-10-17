@@ -1,5 +1,6 @@
 * Make sure you have previously installed git on your machine, and that you have selected a folder in which to clone repositories. One suggestion for MacOS and Linux users: ${HOME}/git
 * [Setup VS Code for your OS platform](https://code.visualstudio.com/docs/setup/setup-overview)
+* For some reason, the key bindings for line editing in zsh in the VSCode Integrated Terminal don't get set up as they do, for example, in a MacOS Terminal shell. So, strongly consider adding something like 'bindkey -e' to your ~/.zshprofile so that you can comfortably line edit while in VSCode Terminal.
 * Setup to work with Python 3 in VS Code following the instructions [here](https://code.visualstudio.com/docs/python/python-tutorial) noting the following specifics:
     * Install Python 3. Check in workflows/continuous-integration-pip.yml jobs:build:strategy:matrix:python-version of the branch you are working in for the version you will need
     * Install the VS Code Python extension
